@@ -1,8 +1,8 @@
 {
   "version": 1,
   "server_id": "092a7c65a0344c56b3c5e333f9f2a4cd",
-  "revision": 1795871327000,
-  "expires_at": 1798463327,
+  "revision": 1795871654000,
+  "expires_at": 1798463654,
   "server_url": "https://teachers-sims-wizard-shortcuts.trycloudflare.com",
-  "signature": "MEQCIGuDO63IZ1qnyCH1DE8Y9/RWJxyb3DVUrxFTRu2LWRVkAiB3bMFT93rLWcv16tFm0btZG73EuqYXWtlxzQDfm6zksQ=="
+  "signature": "MEUCIQCswFFV7Qmygt5QyOYIHIsyWjx4DpbZ+tdWphGtZixRTQIgUem9AjKJom5g/mFExl5USjryM7VioP58ygImTz+PcN4="
 }
