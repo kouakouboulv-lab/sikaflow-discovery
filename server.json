@@ -1,8 +1,8 @@
 {
   "version": 1,
   "server_id": "092a7c65a0344c56b3c5e333f9f2a4cd",
-  "revision": 1795883671000,
-  "expires_at": 1798475671,
-  "server_url": "https://pin-mat-mil-vessel.trycloudflare.com",
-  "signature": "MEQCIFjR3hppLwB2wPbRbogQWsQUZCOLdcvCvJsB/k2R8wCoAiBRgaqp71dynS6yMvruHtWa/lCSPU2y2Tv3Ves72YXODg=="
+  "revision": 1795885144000,
+  "expires_at": 1798477144,
+  "server_url": "https://energy-productive-desired-wallet.trycloudflare.com",
+  "signature": "MEUCIHuukVYQPGnaOxy568bHtG1fiAhHaRpRmKMTwqKEKcpGAiEAw1AfHxxyuFiyuBEO/VZPg99cNTkJVbuJJE750DGI5b0="
 }
