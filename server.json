@@ -1,8 +1,8 @@
 {
   "version": 1,
   "server_id": "092a7c65a0344c56b3c5e333f9f2a4cd",
-  "revision": 1795885488000,
-  "expires_at": 1798477488,
+  "revision": 1795885822000,
+  "expires_at": 1798477822,
   "server_url": "https://energy-productive-desired-wallet.trycloudflare.com",
-  "signature": "MEYCIQDIfyA83B2/8r5vVKwb/ybrPzOUVS+F5l3nfg95z2mmKQIhAPVr1gTO4o1FUDsF08esac5oAOF7HF06YJTqA76tf23G"
+  "signature": "MEUCIEu+bIGzFiQFSWXzITT1ccasTZxQQ/RPzk+doN3vZ199AiEA2hhUzTwiIrxI29TMGW5wsSOnTXTPsrC2RfX1C9xceAY="
 }
