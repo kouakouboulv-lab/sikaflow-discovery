@@ -1,8 +1,8 @@
 {
   "version": 1,
   "server_id": "092a7c65a0344c56b3c5e333f9f2a4cd",
-  "revision": 1795973821000,
-  "expires_at": 1798565821,
+  "revision": 1795975729000,
+  "expires_at": 1798567729,
   "server_url": "https://education-continuous-exemption-tool.trycloudflare.com",
-  "signature": "MEUCIECRKhPrBiBksH00ZQ9KcDOi9qLBCTAIh+a+kiveBSpOAiEAmP7GvcVkodk74aSE0zENpMQzDUdAEsVuuipC38Sj6Lk="
+  "signature": "MEQCIGVwIfhNAcPJXxyiNnqo2qw/sipb7DfXyc8NvhXyZQkEAiBayv5UdPobY/wA3Z0RAjGsLVmy87np0QdoGgDTPe1z/g=="
 }
