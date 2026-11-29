@@ -1,8 +1,8 @@
 {
   "version": 1,
   "server_id": "092a7c65a0344c56b3c5e333f9f2a4cd",
-  "revision": 1795959188000,
-  "expires_at": 1798551188,
+  "revision": 1795959531000,
+  "expires_at": 1798551531,
   "server_url": "https://rover-insider-retailer-addressing.trycloudflare.com",
-  "signature": "MEQCIAOmS7Zgdpt6o7cdC+3j/7SuYDqLFcYuGPdYgVz7CrmfAiB46tkdQXiV+u4v4hdo6CYwTHaYHFDzsgWl/cg53J4Ggg=="
+  "signature": "MEYCIQCvOIceKOEH8e+64E0ssujuowap5dHfCZWAI8A7nPNU6AIhAO9O5feFw62X05IfpDSENm+wJDQsEsi1PqLvVR+Tff1y"
 }
