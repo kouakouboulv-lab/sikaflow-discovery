@@ -1,8 +1,8 @@
 {
   "version": 1,
   "server_id": "092a7c65a0344c56b3c5e333f9f2a4cd",
-  "revision": 1796065966000,
-  "expires_at": 1798657966,
+  "revision": 1796066293000,
+  "expires_at": 1798658293,
   "server_url": "https://judge-doe-everywhere-microwave.trycloudflare.com",
-  "signature": "MEUCIQC/+c8IJO8m91AiYlpBcglLl3ueNDJ46lFMJUEUAMAPzAIgIVTOxgDnMzgK1nTwLMGchUwseD32PPuqX2/PRYAT5A4="
+  "signature": "MEYCIQDu0gCc5KBqPZUNxu612QzlVZ612iqslnpZ0ly/2shv6gIhALO3eodESEguUtJq6FTqnlzZa/+RRXm61rhO/XGXNCW7"
 }
