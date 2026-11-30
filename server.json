@@ -1,8 +1,8 @@
 {
   "version": 1,
   "server_id": "092a7c65a0344c56b3c5e333f9f2a4cd",
-  "revision": 1796067509000,
-  "expires_at": 1798659509,
+  "revision": 1796067835000,
+  "expires_at": 1798659835,
   "server_url": "https://sight-bloggers-detailed-pamela.trycloudflare.com",
-  "signature": "MEUCIQCUEDIALVkNWiysnB1bWTfBfbKAIBrfCaYG73B/AoqKXgIgOXN21/lZJAu5C1B9/kHg7//eiDNvysnK9b8JisRNkL4="
+  "signature": "MEUCIQDUNBM7Nq8y+rrEpFbYMO7oKcTI6PdqaotYnZYHHS07iQIgOrbTuder42T2Z0FbfdVGdwi16XhGE2QWPedvE/qfsqY="
 }
