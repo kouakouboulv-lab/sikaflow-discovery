@@ -1,8 +1,8 @@
 {
   "version": 1,
   "server_id": "092a7c65a0344c56b3c5e333f9f2a4cd",
-  "revision": 1797411357000,
-  "expires_at": 1800003357,
+  "revision": 1797411688000,
+  "expires_at": 1800003688,
   "server_url": "https://heater-investigator-customise-eat.trycloudflare.com",
-  "signature": "MEUCIQCCB6AlxohW3xnCPif5LfYsERRQbeRfgc+T7cOMLc14qAIgA3C/mBNahzWKq571kOYD5StfMTN8sdQTSaeEl83eCuU="
+  "signature": "MEUCIB1CcDvFAoSe/AvxSV/6ijjRukfa8rGnCYBn0OwOXvctAiEA5DleDF33NfcvU4lwjcl9C5HmHe2S5wExerW7CnfiVv8="
 }
