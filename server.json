@@ -1,8 +1,8 @@
 {
   "version": 1,
   "server_id": "092a7c65a0344c56b3c5e333f9f2a4cd",
-  "revision": 1797371061000,
-  "expires_at": 1799963061,
-  "server_url": "https://cartoon-tile-join-acid.trycloudflare.com",
-  "signature": "MEYCIQDL+G1ZR2RUi0aS7HHMAPhNyem7g787idmq/47ByBHWuQIhALvGChdIU7SBX4WkumTKXtt9dAvNYpz2v5hOJMJIH6PA"
+  "revision": 1797408871000,
+  "expires_at": 1800000871,
+  "server_url": "https://production-theatre-establishing-handles.trycloudflare.com",
+  "signature": "MEYCIQCr1wvCa3sofl8/+7Pt/v3zSsxUInaWI00rAc6HOmLXswIhAM2ZYkM8ZL5O6Qs1ogrha8NSTq2PfD+JqXqIUiLff3Xk"
 }
