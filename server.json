@@ -1,8 +1,8 @@
 {
   "version": 1,
   "server_id": "092a7c65a0344c56b3c5e333f9f2a4cd",
-  "revision": 1797637471000,
-  "expires_at": 1800229471,
+  "revision": 1797637922000,
+  "expires_at": 1800229922,
   "server_url": "https://priorities-baby-george-targets.trycloudflare.com",
-  "signature": "MEQCIEqhMtUQSCK6nXHJbwkIpwwO7DHJujtm/eZoWgB759uYAiAUvWLmj8xQ8U4z1Gr7H5kH6//3qaW5MXP2YvQQ+cX3QA=="
+  "signature": "MEUCIGxKfZ3/y2mTJWrGZL6d9EuSa6eSZUAN2L1mr7KVICU4AiEAj92WJseHH5K3ftviTHPZwqsZoa/J7lF6dEmwdLWRjBQ="
 }
