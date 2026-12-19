@@ -1,8 +1,8 @@
 {
   "version": 1,
   "server_id": "092a7c65a0344c56b3c5e333f9f2a4cd",
-  "revision": 1797686379000,
-  "expires_at": 1800278379,
+  "revision": 1797686599000,
+  "expires_at": 1800278599,
   "server_url": "https://fig-then-lands-throat.trycloudflare.com",
-  "signature": "MEQCICeYvLSiejEoGLh8NalIGW9FpOHqYSK3hBaWk/ljsBhQAiAW8m/tHHXyfoisIA2rkKOUDZIq+e0CBY8tZ3eAKg6PgQ=="
+  "signature": "MEYCIQDEAabA+c2ZEIdISp18DD2wyoVqLvt7hNxGrZuo4feH2AIhAN1/ky5EZ3bK+D/9cYKVwJCK5sIZdU+h+Tt3I87qwuXL"
 }
