@@ -1,8 +1,8 @@
 {
   "version": 1,
   "server_id": "092a7c65a0344c56b3c5e333f9f2a4cd",
-  "revision": 1797671887000,
-  "expires_at": 1800263887,
+  "revision": 1797672160000,
+  "expires_at": 1800264160,
   "server_url": "https://rocky-persistent-movers-technologies.trycloudflare.com",
-  "signature": "MEQCIC2yHZHe+sznQN5qlaS3VW5ifnfRgsnl0+kwQ9I7OfhQAiBV4bu9bh7HcQxIB6Ag6a+GFgXfSttDvM2rL2WPEPAM/w=="
+  "signature": "MEYCIQD1Z21yXsg510MF5f7iNQ1K41F2rooRzQZxWPgoitO1PwIhAPD7VZboJ4lLDMQKuzsn1YF7ihvAlLxLQX4zpPfetmN7"
 }
